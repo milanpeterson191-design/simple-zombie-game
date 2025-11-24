@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Zombie Game</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #222;
+            font-family: Arial, sans-serif;
+        }
+        #gameCanvas {
+            border: 2px solid #555;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="gameCanvas"></canvas>
+    
+    <img id="zombie-img" src="zombie_texture.png" style="display:none;"> 
+    <img id="player-img" src="player_texture.png" style="display:none;">
+    <img id="coin-img" src="coin_texture.png" style="display:none;">
+    <img id="heal-coin-img" src="heal_coin_texture.png" style="display:none;">
+    
+    <script src="game.js"></script>
+</body>
+</html>
